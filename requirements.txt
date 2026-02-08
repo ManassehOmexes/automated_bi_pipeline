@@ -1,0 +1,17 @@
+# === Database ===
+psycopg2-binary==2.9.9
+
+# === Data Processing ===
+pandas==2.1.4
+
+# === dbt ===
+dbt-postgres==1.7.4
+
+# === Configuration ===
+python-dotenv==1.0.0
+pyyaml==6.0.1
+
+# === Development (optional) ===
+# black==24.1.1
+# pylint==3.0.3
+# pytest==7.4.3
